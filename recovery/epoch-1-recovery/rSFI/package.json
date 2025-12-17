@@ -19,10 +19,10 @@
     "ganache-cli": "^6.12.1",
     "ganache-time-traveler": "^1.0.15",
     "husky": "^4.3.0",
-    "mocha": "^8.2.0",
+    "mocha": "^8.4.0",
     "solidity-docgen": "^0.5.7",
     "solhint": "^3.3.0",
-    "truffle": "^5.1.50"
+    "truffle": "^5.11.5"
   },
   "dependencies": {
     "commander": "^6.2.0",
